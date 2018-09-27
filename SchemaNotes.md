@@ -73,7 +73,7 @@ The DDAH tables need a very serious look.  For example, we may want to keep the 
 |	tutorial_category | string | `Classroom TA` |
 |	department | string | `Computer Science` |
 |	scaling_learning | boolean | `false` |
-|	nag_count | integer | |
+|	nag_count | integer | `0` |
 |	send_date | datetime | |
 |	status | string | |
 |	supervisor_signature | string | |
@@ -128,7 +128,7 @@ The DDAH tables need a very serious look.  For example, we may want to keep the 
 |	end_date | datetime | |
 |	session_id | **reference** | |
 
-| p**reference**s | type | default |
+| preferences | type | default |
 | --- | --- | --- |
 |	application_id | **reference** | |
 |	position_id | **reference** | |
@@ -138,7 +138,7 @@ The DDAH tables need a very serious look.  For example, we may want to keep the 
 | --- | --- | --- |
 |	year | integer | |
 |	semester | string | |
-|	pay | float | |
+|	pay | float | `0.0` |
 
 | tasks | type | default |
 | --- | --- | --- |
