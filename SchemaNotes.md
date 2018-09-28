@@ -4,7 +4,7 @@ When we are looking at creating the new schema, we should probably merge the Off
 
 The DDAH tables need a very serious look.  For example, we may want to keep the Task table from the development branch.
 
-**NOTE:** There is a Visio file (.vsdx) in the repo of this wiki for creating the following ER Diagram. It can be used as a base for further modifications.
+**NOTE:** There is a Visio file (.vsdx) in the repo of this wiki for the following ER Diagram. It can be used as a base for further modifications.
 
 [[schema.png|alt=ER Diagram]]
 
