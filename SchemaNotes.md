@@ -79,7 +79,7 @@ The DDAH tables need a very serious look.  For example, we may want to keep the 
 |	scaling_learning | boolean | `false` |
 |	nag_count | integer | `0` |
 |	send_date | datetime | |
-|	status | string | |
+|	status | string | `Created` |
 |	supervisor_signature | string | |
 |	supervisor_sign_date | datetime | |
 |	ta_coord_signature | string | |
