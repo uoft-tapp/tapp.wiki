@@ -3,4 +3,4 @@ Welcome to the tapp wiki!
 
 ## Developer documentation
 
-SchemaNotes
+[[Schema Notes (Back-end)|https://github.com/uoft-tapp/tapp/wiki/SchemaNotes]]
