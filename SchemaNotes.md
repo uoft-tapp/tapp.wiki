@@ -4,6 +4,8 @@ When we are looking at creating the new schema, we should probably merge the Off
 
 The DDAH tables need a very serious look.  For example, we may want to keep the Task table from the development branch.
 
+[[schema.png|alt=ER Diagram]]
+
 | allocations | type | default |
 | --- | --- | --- |
 |	num_unit | integer | |
