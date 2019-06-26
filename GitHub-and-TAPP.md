@@ -1,4 +1,4 @@
-(Note: This was stolen from MarkUs. 
+(Note: This was stolen from MarkUs.)
 
 ### Setting up TAPP and GitHub
 
