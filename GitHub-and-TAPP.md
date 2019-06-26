@@ -21,7 +21,7 @@
 
 6.  Next, create a "remote" to the master repository of TAPP upstream. This will be used to keep your local copy up to date.
 
-        $ git remote add upstream git://github.com/tapp/tapp.git
+        $ git remote add upstream git://github.com/uoft-tapp/tapp.git
 
     Note the remote origin should point to the SSH URL you cloned with. If this URL contains “https”, then you have not cloned using SSH. Run the following command to change it to the URL used when cloning.
 
