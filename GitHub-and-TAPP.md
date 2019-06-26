@@ -1,3 +1,5 @@
+(Note: This was stolen from MarkUs. 
+
 ### Setting up TAPP and GitHub
 
 1.  Open a GitHub account and set up an [SSH public key for Git](https://help.github.com/articles/generating-ssh-keys)\_
@@ -63,7 +65,7 @@ The steps involved until your code ends up in the main TAPP repository are the f
 
 ### The Three TAPP Git Repositories
 
-In the above picture you can see 3 main Git repositories you will interact with. The most important ones are your forked TAPP repository (this is most likely the only TAPP Git repository on GitHub you have read+write access to) and the clone of this repository on your local machine. If you do branch sharing with another team member that's a slightly different story and beyond the point of giving a brief overview.
+There are 3 main Git repositories you will interact with. The most important ones are your forked TAPP repository (this is most likely the only TAPP Git repository on GitHub you have read+write access to) and the clone of this repository on your local machine. If you do branch sharing with another team member that's a slightly different story and beyond the point of giving a brief overview.
 
 ### Your Fork of the TAPP Git Repository
 
