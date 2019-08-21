@@ -1,4 +1,4 @@
-Redux Store Setup 
+# Redux Store Setup 
 
 TAPP uses redux as a state manager for the frontend.  The redux store that keeps track of the application state has two main objects: `ui` and `model`.  Below is a screenshot of what the redux store looks like: 
 
@@ -8,7 +8,7 @@ TAPP uses redux as a state manager for the frontend.  The redux store that keeps
 
 `ui`: This object contains data that manages the ui state of various components.  Each child within this object holds the ui data for a single connected component/view.  Generally, data that is not from the api backend but is necessary for rendering the ui is stored in this store.  Things that are stored here can be search box queries and rows that are selected in a table. 
  
-Reducers and Actions 
+# Reducers and Actions 
 
 Redux stores keep a record of the state of our application.  Whenever a change occurs, we need to update the store to represent the new state.  Redux stores can only be updated through actions and reducers.  Actions are objects that contain a string field `type`, which describes what the action is, and an object field `payload`, which contains information about how the state has changed.  Reducers are functions that takes an action and a state as arguments, and returns a new state.  Whenever a user performs an action that changes the model or the ui, such as creating a new position or expanding a ui element, we need to dispatch an action so that the reducer can generate a new state.  
 
