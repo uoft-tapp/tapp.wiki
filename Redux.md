@@ -1,4 +1,4 @@
-# Redux Store Setup 
+# Redux Store Structure 
 
 TAPP uses redux as a state manager for the frontend.  The redux store that keeps track of the application state has two main objects: `ui` and `model`.  Below is a screenshot of what the redux store looks like: 
 
