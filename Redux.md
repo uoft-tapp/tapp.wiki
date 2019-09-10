@@ -14,5 +14,25 @@ Redux stores keep a record of the state of our application.  Whenever a change o
 
 The actions and reducers for the `model` store is handled slightly differently from the actions and reducers for the `ui` store.  All of the actions and reducers that manage api data is stored in `src/api/`.  Within each of the files in the actions directory, we define a set of action generator functions with `actionFactory` and a set of dispatchers.  Action generators are functions that return an action in a standardized format.  Dispatchers are functions that perform some logic, and then dispatches an action based on the result.  Let’s take a look at the action file applicant.js: 
 
-Here, we see a list of action generator functions defined on lines 19-22.  `fetchApplicantsSuccess` for example is a function that that takes api response data and returns an action of `type` “FETCH_APPLICANTS_SUCCESS”.  The dispatcher `fetchApplicants` is the function that actually performs the api call that fetches the applicant data from the backend, and then passes this data into the `fetchApplicantsSuccess` action generator.  The returned action is then dispatched to the reducer that manages the `applicants` store in the `model` store.  
+```javascript
+// actions
+const fetchApplicantsSuccess = actionFactory(FETCH_APPLICANTS_SUCCESS);
+const fetchOneApplicantSuccess = actionFactory(FETCH_ONE_APPLICANT_SUCCESS);
+const upsertOneApplicantSuccess = actionFactory(UPSERT_ONE_APPLICANT_SUCCESS);
+const deleteOneApplicantSuccess = actionFactory(DELETE_ONE_APPLICANT_SUCCESS);
+
+// dispatchers
+export const fetchApplicants = validatedApiDispatcher({
+    name: "fetchApplicants",
+    description: "Fetch applicants",
+    onErrorDispatch: e => fetchError(e.toString()),
+    dispatcher: () => async (dispatch, getState) => {
+        const { id: activeSessionId } = getState().model.sessions.activeSession;
+        const data = await apiGET(`/sessions/${activeSessionId}/applicants`);
+        dispatch(fetchApplicantsSuccess(data));
+    }
+});
+```
+
+Here, we see a list of action generator functions defined on lines 2-5.  `fetchApplicantsSuccess` for example is a function that that takes api response data and returns an action of `type` “FETCH_APPLICANTS_SUCCESS”.  The dispatcher `fetchApplicants` is the function that actually performs the api call that fetches the applicant data from the backend, and then passes this data into the `fetchApplicantsSuccess` action generator.  The returned action is then dispatched to the reducer that manages the `applicants` store in the `model` store.  
 In the reducers directory, each file defines a reducer for each of the `model` stores.  The reducer receives the actions dispatched by the dispatchers in the actions files, and returns a state with an updated `_modelData` field that reflects the action.  The reducers are then exported and imported by the rootReducer.  The rootReducer aggregates all of the reducers from both the `model` store and the `ui` store, and sets up the final complete redux store.  
