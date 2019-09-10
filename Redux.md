@@ -4,7 +4,7 @@ TAPP uses redux as a state manager for the frontend.  The redux store that keeps
 ![](Redux/redux_example_1.png)
 
 `model`: This object contains data that is fetched from the api backend.  Each child within this object holds data from a single model class and contains the field `_modelData`, which is a list of the fetched data.  This allows all of the api data to reside in one location, so that if there are multiple components that all deal with the same mode class, they don’t need to individually manage their own api data. For example, below is an image where the the redux store holds 2 sessions fetched from the backend: 
-
+![](Redux/redux_example_2.png)
 
 `ui`: This object contains data that manages the ui state of various components.  Each child within this object holds the ui data for a single connected component/view.  Generally, data that is not from the api backend but is necessary for rendering the ui is stored in this store.  Things that are stored here can be search box queries and rows that are selected in a table. 
  
