@@ -1,4 +1,4 @@
-This is the current database schema. Refer to `db/schema.rb` for full details.
+This is the current database schema.
 
 ![ER Diagram](https://github.com/uoft-tapp/tapp/blob/master/backend/docs/erd.svg)
 
