@@ -1,6 +1,6 @@
 This is the current database schema. Refer to `db/schema.rb` for full details.
 
-![ER Diagram](schema.png)
+![ER Diagram](https://github.com/uoft-tapp/tapp/blob/master/backend/docs/erd.svg)
 
 Note: Whenever you run `docker-compose exec api rake db:migrate` this diagram generates as `api/docs/erd.svg`.
 
