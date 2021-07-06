@@ -26,7 +26,7 @@ Table fields
 * Coordinators
 * Number of TAs with and assignment (offer?)
 * Number of expected TAs
-
+![](Images/instructors/positions-default.png)
 ### Position View ###
 
 This is the view that you get to by clicking on a position.  Nav bar should be the same as above.
