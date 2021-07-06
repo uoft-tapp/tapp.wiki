@@ -65,5 +65,8 @@ Note: number of contract hours is missing from the diagram below.
 ![](Images/instructors/ddah-assign-tasks.png)
 
 
+### Additional
+
+The archive tab will eventually allow instructors to view positions and hired TAs from the past by session. They will not be able to see past applications.
 
 
