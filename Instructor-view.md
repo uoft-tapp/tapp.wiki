@@ -46,5 +46,24 @@ Sidebar:
    * Export
    * Edit DDAH
 
+![](Images/instructors/assignments.png)
+
+### DDAH Add Tasks
+
+The DDAH views are divided into two (so far).  The first allows the instructor to define the tasks for the TAs. Each task has a category assigned to it. We probably also need to include a handful of other fields such as type of tutorial, or whether the TA will get training, number of students per TA, etc.
+
+Question: Do you want the instructor to be able to add a default number of hours for a task?
+
+![](Images/instructors/ddah-add-task.png)
+
+### DDAH Assign Tasks
+
+The instructor is presented with a table with the duties defined in the "Add Tasks" view as columns, and the TAs as rows.  They can enter the number of hours for each task in the appropriate cells.  The should be a visible indication that if the total number of hours does not match the number of hours in the contract.  
+
+Note: number of contract hours is missing from the diagram below.
+
+![](Images/instructors/ddah-assign-tasks.png)
+
+
 
 
